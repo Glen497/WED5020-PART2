@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title desc">
+  <title id="title">Everyday dog care</title>
+  <desc id="desc">A dog relaxes beside a water bowl and a small plant.</desc>
+  <rect width="360" height="240" rx="26" fill="#eaf4ee"/>
+  <path d="M0 188c72-27 137-8 191 4 62 15 112 0 169-20v68H0Z" fill="#c5dfc7"/>
+  <ellipse cx="172" cy="197" rx="100" ry="9" fill="#80aa83" opacity=".32"/>
+  <path d="M92 119c0-33 26-55 61-55s59 23 59 55v48H91Z" fill="#c07b43"/>
+  <path d="M101 82c-20-19-25-40-10-47 16-8 29 7 34 27m65 18c22-14 30-35 16-46-16-12-34-2-44 17" fill="#9f5e34"/>
+  <path d="M101 116c9-25 26-39 52-39s43 16 51 41v36h-103Z" fill="#e0a05e"/>
+  <ellipse cx="126" cy="118" rx="4" ry="5" fill="#263238"/>
+  <ellipse cx="166" cy="118" rx="4" ry="5" fill="#263238"/>
+  <ellipse cx="146" cy="135" rx="8" ry="6" fill="#573c30"/>
+  <path d="M138 143c5 5 11 5 16 0" fill="none" stroke="#724a37" stroke-width="3" stroke-linecap="round"/>
+  <path d="M103 154h-12v31m96-31h16v31" fill="none" stroke="#9f5e34" stroke-width="8" stroke-linecap="round"/>
+  <path d="M229 159h81l-10 30h-61Z" fill="#83b3b3"/>
+  <path d="M237 158c5 10 55 10 66 0" fill="none" stroke="#d4eeee" stroke-width="4"/>
+  <path d="M270 166h2" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M57 174c2-25 10-41 23-54m-20 29-18-15m30-1 17-17m-23 35 26-2" fill="none" stroke="#598c5f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M47 180h38" stroke="#8b674e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M274 67c0-11 9-20 20-20s20 9 20 20c0 14-20 31-20 31s-20-17-20-31Z" fill="#ffb74d"/>
+  <path d="M287 67h14m-7-7v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

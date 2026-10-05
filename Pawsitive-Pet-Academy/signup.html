@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for a Pawsitive Pet Academy course with your details and your pet's information.">
+  <title>Sign Up | Pawsitive Pet Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Pawsitive Pet Academy home"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">Pawsitive <span>Pet Academy</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="site-nav" id="site-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a class="nav-cta current" aria-current="page" href="signup.html">Sign Up</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero"><div class="container page-hero-inner"><p class="eyebrow">Your learning journey starts here</p><h1>Join the Academy</h1><p>Tell us a little about yourself and the pet you would like to learn with.</p><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Sign Up</span></nav></div></section>
+    <section class="section section-white"><div class="container signup-layout"><aside class="signup-aside"><p class="eyebrow">Before you begin</p><h2>One small step towards a stronger bond.</h2><p>Choose a course that matches your current goals. You can contact us if you are not sure where to start.</p><img src="images/puppy-training.svg" alt="A playful puppy sitting ready to learn" loading="lazy"><p class="aside-note">This is a demonstration form for a student project. Do not enter real passwords or personal information.</p></aside>
+      <form class="form-card signup-form" id="signup-form" novalidate>
+        <h2>Registration details</h2><p class="form-intro">Fields marked with <span aria-hidden="true">*</span> are required.</p>
+        <fieldset><legend>Your details</legend><div class="form-grid">
+          <div class="form-field"><label for="first-name">First Name <span aria-hidden="true">*</span></label><input id="first-name" name="firstName" type="text" autocomplete="given-name" required minlength="2"></div>
+          <div class="form-field"><label for="last-name">Last Name <span aria-hidden="true">*</span></label><input id="last-name" name="lastName" type="text" autocomplete="family-name" required minlength="2"></div>
+          <div class="form-field"><label for="signup-email">Email <span aria-hidden="true">*</span></label><input id="signup-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-field"><label for="signup-phone">Phone <span aria-hidden="true">*</span></label><input id="signup-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="7" maxlength="20"></div>
+        </div></fieldset>
+        <fieldset><legend>About your pet</legend><div class="form-grid">
+          <div class="form-field"><label for="pet-name">Pet Name <span aria-hidden="true">*</span></label><input id="pet-name" name="petName" type="text" required minlength="1"></div>
+          <div class="form-field"><label for="pet-type">Pet Type <span aria-hidden="true">*</span></label><select id="pet-type" name="petType" required><option value="">Choose a pet type</option><option>Dog</option><option>Cat</option><option>Other</option></select></div>
+          <div class="form-field"><label for="pet-age">Pet Age <span aria-hidden="true">*</span></label><select id="pet-age" name="petAge" required><option value="">Choose an age range</option><option>Under 6 months</option><option>6–12 months</option><option>1–3 years</option><option>4–7 years</option><option>8 years or older</option></select></div>
+          <div class="form-field"><label for="course-choice">Course Selection <span aria-hidden="true">*</span></label><select id="course-choice" name="course" required><option value="">Choose a course</option><option value="puppy-basics">Puppy Basics</option><option value="basic-obedience">Basic Obedience</option><option value="advanced-obedience">Advanced Obedience</option><option value="pet-behaviour">Pet Behaviour</option><option value="responsible-ownership">Responsible Pet Ownership</option><option value="pet-care">Pet Care Essentials</option></select></div>
+        </div></fieldset>
+        <fieldset><legend>Create a password</legend><div class="form-grid">
+          <div class="form-field"><label for="password">Password <span aria-hidden="true">*</span></label><input id="password" name="password" type="password" autocomplete="new-password" required minlength="8" aria-describedby="password-help"><small id="password-help">Use at least 8 characters.</small></div>
+          <div class="form-field"><label for="confirm-password">Confirm Password <span aria-hidden="true">*</span></label><input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8"></div>
+        </div></fieldset>
+        <div class="form-field terms-field"><label class="checkbox-label" for="terms"><input id="terms" name="terms" type="checkbox" required><span>I agree to the terms and understand this form is a project demonstration. <span aria-hidden="true">*</span></span></label></div>
+        <button class="button button-primary" type="submit">Sign Up</button>
+        <p class="form-status" id="signup-status" role="status" aria-live="polite"></p>
+        <p class="form-note">Your information stays in this browser and is not submitted anywhere. Use fictional details for testing.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-about"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">Pawsitive <span>Pet Academy</span></span></a><p>Friendly learning for pets and the people who love them.</p></div><div><h2 class="footer-title">Explore</h2><ul class="footer-links"><li><a href="about.html">About us</a></li><li><a href="courses.html">Courses</a></li><li><a href="services.html">Services</a></li><li><a href="signup.html" aria-current="page">Sign up</a></li></ul></div><div><h2 class="footer-title">Say hello</h2><ul class="footer-links"><li><a href="mailto:hello@pawsitiveacademy.example">hello@pawsitiveacademy.example</a></li><li><a href="tel:+27115550184">+27 11 555 0184</a></li><li><a href="contact.html">Contact page</a></li></ul></div></div><div class="container footer-bottom"><p>© 2026 Pawsitive Pet Academy. Student project for WDE5020POE.</p><a href="contact.html">Questions? Get in touch</a></div></footer>
+</body>
+</html>
