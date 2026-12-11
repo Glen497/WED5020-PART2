@@ -1,0 +1,22 @@
+REFERENCES
+
+MDN Web Docs. (n.d.). HTML: HyperText Markup Language.
+https://developer.mozilla.org/en-US/docs/Web/HTML
+
+MDN Web Docs. (n.d.). CSS: Cascading Style Sheets.
+https://developer.mozilla.org/en-US/docs/Web/CSS
+
+MDN Web Docs. (n.d.). CSS media queries.
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries
+
+MDN Web Docs. (n.d.). CSS flexible box layout.
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout
+
+MDN Web Docs. (n.d.). CSS grid layout.
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+
+MDN Web Docs. (n.d.). JavaScript.
+https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+World Wide Web Consortium (W3C). (n.d.). Web Content Accessibility
+Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/
